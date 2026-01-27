@@ -1,0 +1,67 @@
+.container{
+    display: flex;
+    gap:25px;
+    margin-top: 20px;
+    justify-content: center;
+
+
+}
+.container1{
+    display: flex;
+    gap:25px;
+    margin-top: 20px;
+    justify-content: center;
+    margin-bottom: 50px;
+
+}
+.box{
+    width: 300px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    
+}
+.body{
+    background: #b8bccf;
+background: radial-gradient(circle, rgba(184, 188, 207, 1) 0%, rgba(115, 69, 69, 1) 100%);
+}
+.card{
+    width: 16rem;
+    height: 370px;
+   border-radius: 15px; 
+   box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.4);
+   overflow: hidden;
+}
+
+         .btn-grad {background-image: linear-gradient(to right, #1D976C 0%, #93F9B9  51%, #1D976C  100%)}
+         .btn-grad {
+            margin: 10px;
+            padding: 15px 45px;
+            text-align: center;
+            text-transform: uppercase;
+            transition: 0.5s;
+            background-size: 200% auto;
+            color: white;            
+            box-shadow: 0 0 20px #eee;
+            border-radius: 10px;
+            display: block;
+          }
+
+          .btn-grad:hover {
+            background-position: right center; /* change the direction of the change here */
+            color: #fff;
+            text-decoration: none;
+          }
+    .img{
+        width: 260px;
+        height: 240px;
+        display: flex;
+        border-radius: 20px;
+    }
+     .img1{
+        width: 500px;
+        height: 250px;
+        display: flex;
+        border-radius: 20px;
+    }
